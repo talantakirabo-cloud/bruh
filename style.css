@@ -1,0 +1,15 @@
+*{
+    background-color: grey;
+    margin: 0;
+    box-sizing: border-box;
+}
+.header{
+    justify-content: space-around;
+    align-items:row ;
+    display: flex;
+    flex-direction: row;
+    background-color: grey;
+}
+.links{
+    fo
+}
